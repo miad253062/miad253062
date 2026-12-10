@@ -62,32 +62,32 @@ I am an **Electrical & Electronic Engineering** undergraduate who enjoys bridgin
 
 #### **🌐 Web Development**
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-1E293B?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img height="35" src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img height="35" src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img height="35" src="https://img.shields.io/badge/NEXT.JS-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img height="35" src="https://img.shields.io/badge/REACT-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+  <img height="35" src="https://img.shields.io/badge/NODE.JS-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img height="35" src="https://img.shields.io/badge/EXPRESS.JS-1E293B?style=flat&logo=express&logoColor=white" alt="Express.js" />
+  <img height="35" src="https://img.shields.io/badge/MONGODB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img height="35" src="https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
 
 #### **🔧 Programming, Engineering & OS**
 <p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img height="35" src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" />
+  <img height="35" src="https://img.shields.io/badge/PYTHON-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img height="35" src="https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white" alt="MATLAB" />
+  <img height="35" src="https://img.shields.io/badge/LINUX-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
+  <img height="35" src="https://img.shields.io/badge/GIT-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+  <img height="35" src="https://img.shields.io/badge/VERCEL-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
 #### **🔌 Electronics & Hardware**
 <p>
-  <img src="https://img.shields.io/badge/Analog_Circuits-0284C7?style=for-the-badge" alt="Analog Circuits" />
-  <img src="https://img.shields.io/badge/Digital_Logic-4F46E5?style=for-the-badge" alt="Digital Logic" />
-  <img src="https://img.shields.io/badge/Discrete_Components-D97706?style=for-the-badge" alt="Discrete Components" />
-  <img src="https://img.shields.io/badge/Circuit_Prototyping-059669?style=for-the-badge" alt="Circuit Prototyping" />
+  <img height="35" src="https://img.shields.io/badge/ANALOG_CIRCUITS-0284C7?style=flat" alt="Analog Circuits" />
+  <img height="35" src="https://img.shields.io/badge/DIGITAL_LOGIC-4F46E5?style=flat" alt="Digital Logic" />
+  <img height="35" src="https://img.shields.io/badge/DISCRETE_COMPONENTS-D97706?style=flat" alt="Discrete Components" />
+  <img height="35" src="https://img.shields.io/badge/CIRCUIT_PROTOTYPING-059669?style=flat" alt="Circuit Prototyping" />
 </p>
 
 ---
