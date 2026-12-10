@@ -162,8 +162,6 @@ Beyond software, I design and test functional circuits built from raw discrete c
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=miad253062&theme=tokyonight&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=miad253062&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
 </div>
 
 ---
