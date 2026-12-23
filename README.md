@@ -86,6 +86,17 @@ I am an **Electrical & Electronic Engineering** undergraduate who enjoys bridgin
 <table width="100%">
   <tr>
     <td width="100%">
+      <h3>🌾 KrishiHaat — <em>Farm-to-Table Agricultural Marketplace</em></h3>
+      <p>Full-stack agricultural marketplace with role-based dashboards (Admin, Operator, Buyer), Stripe payment integration, BetterAuth security, and a live-data-powered Google Gemini AI harvest assistant.</p>
+      <p><strong>Tech Stack:</strong> <code>Next.js</code> <code>TypeScript</code> <code>Express.js</code> <code>MongoDB</code> <code>Stripe</code> <code>BetterAuth</code> <code>Gemini AI</code></p>
+      <p>
+        <a href="https://krishihaat-client-teal.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Demo" /></a>
+        <a href="https://github.com/miad253062/Krishihaat_client" target="_blank"><img src="https://img.shields.io/badge/Client_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Client Repo" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
       <h3>🛒 Bazar Dor — <em>Daily Commodity Price Tracker</em></h3>
       <p>Real-time commodity price updates with secure user authentication and clean market tracking.</p>
       <p><strong>Tech Stack:</strong> <code>Next.js</code> <code>TypeScript</code> <code>MongoDB</code> <code>Tailwind CSS</code></p>
@@ -118,7 +129,6 @@ I am an **Electrical & Electronic Engineering** undergraduate who enjoys bridgin
     </td>
   </tr>
 </table>
-
 ---
 
 ## 🔬 Hardware Lab
